@@ -1,0 +1,40 @@
+[
+    {
+        "tipo": "EmpleadoTiempoCompleto",
+        "nombre": "Johan",
+        "id": 1,
+        "salario_base": 1000.0
+    },
+    {
+        "tipo": "EmpleadoTiempoCompleto",
+        "nombre": "David",
+        "id": 2,
+        "salario_base": 1000.0
+    },
+    {
+        "tipo": "EmpleadoTiempoCompletoBonificado",
+        "nombre": "Luis",
+        "id": 3,
+        "salario": 1000.0,
+        "bonificaciones": 0,
+        "bonos_extras": [
+            10.0,
+            15.0,
+            5.0
+        ]
+    },
+    {
+        "tipo": "EmpleadoPorHoras",
+        "nombre": "Carlos",
+        "id": 4,
+        "horas": 40.0,
+        "tarifa": 50.0
+    },
+    {
+        "tipo": "EmpleadoComision",
+        "nombre": "Pedro",
+        "id": 5,
+        "salario": 1000.0,
+        "ventas": 8.0
+    }
+]
